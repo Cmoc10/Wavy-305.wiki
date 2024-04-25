@@ -21,6 +21,8 @@ Wavy is a dynamic and user-centric application designed to enhance beachgoers' e
     APIs: Open Weather Map (Weather), NOAA Tide Occurence API (Tides), Firebase Cloud Function API
     Database: Firebase RTDB
 
+### Full Stack Diagram
+![](tempurl.png)
 
 ## Contributors:
 
