@@ -52,3 +52,4 @@ This cloud function converts the Kelvin number we get forum our weather API into
 ![code for KTF](https://github.com/Cmoc10/Wavy-305/blob/main/docs/Screenshot_convertKelvinToFahrenheit.png)
 ### processGlobalChat
 Deletes any message that is older than an hour old to keep our app updated. We do this through google cloud scheduler.
+![processGlobalChat](https://github.com/Cmoc10/Wavy-305/blob/main/docs/Screenshot_processGlobalChat.png)
