@@ -49,6 +49,6 @@ Our backend is stored in google firebase, we have a real time database, cloud fu
 
 ### convertKelvinToFahrenheit
 This cloud function converts the Kelvin number we get forum our weather API into a more user friendly Fahrenheit number
-
+![code for KTF](https://github.com/Cmoc10/Wavy-305/blob/main/docs/Screenshot_convertKelvinToFahrenheit.png)
 ### processGlobalChat
 Deletes any message that is older than an hour old to keep our app updated. We do this through google cloud scheduler.
