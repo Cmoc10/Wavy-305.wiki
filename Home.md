@@ -22,7 +22,7 @@ Wavy is a dynamic and user-centric application designed to enhance beachgoers' e
     Database: Firebase RTDB
 
 ### Full Stack Diagram
-![](tempurl.png)
+![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/Full%20Stack%20Diagram.jpg)
 
 ## Contributors:
 
