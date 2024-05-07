@@ -14,6 +14,7 @@ Elaborate on how the chat screen works **HERE**
 ## Weather Screen
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/weather_screenshot.png)
 This weather screen was made with the following blocks
+
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/weatherblocks1.png)
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/weatherblocks2.png)
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/weatherblocks3.png)
