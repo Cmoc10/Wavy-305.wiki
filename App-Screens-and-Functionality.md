@@ -3,8 +3,11 @@
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/Hazard-pins.jpg)
 Our pins are made using the following thunkable blocks
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/pins1.png)
+This image shows the blocks that are responsible for adding hazard pins both to the map in the app as well as the backend.
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/pins2.png)
+This image shows the blocks that are responsible for deleting both the pins in the app as well as the backend in firebase.
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/pins3.png)
+This portion of the code shows how pins are initially loaded into the app upon opening by reading all the pins in firebase and creating them within in the app
 Elaborate on how these work **HERE**
 ## Chat Screen
 ![](https://github.com/Cmoc10/Wavy-305/blob/main/docs/chat_screen.png)
